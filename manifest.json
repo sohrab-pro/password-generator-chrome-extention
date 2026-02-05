@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Random Text Generator",
+  "version": "1.0.0",
+  "description": "Generate secure random passwords and text with customizable options",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": [
+    "clipboardWrite"
+  ]
+}
